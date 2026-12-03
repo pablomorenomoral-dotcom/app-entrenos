@@ -1,0 +1,20 @@
+© 2026 Pablo Moreno Moral («El hierro no miente»). Todos los derechos reservados.
+
+Este repositorio contiene la aplicación «El camino del hierro» (su código, su diseño, sus textos,
+sus imágenes y su forma de funcionar). Es una obra protegida por la Ley de Propiedad Intelectual
+española (Real Decreto Legislativo 1/1996) y por los tratados internacionales sobre derechos de autor.
+
+Que el código sea visible en GitHub no concede ninguna licencia. Sin autorización previa y por
+escrito del titular, queda prohibido:
+  - copiar o reproducir el código o el diseño para usarlos, total o parcialmente (salvo lo que el navegador
+    descarga para que la app funcione y lo que la ley permite a un usuario legítimo, artículo 100 TRLPI);
+  - modificarlo, traducirlo, adaptarlo o crear obras derivadas;
+  - distribuirlo, publicarlo, alojarlo o ponerlo a disposición de terceros;
+  - usarlo con fines comerciales o para prestar servicios parecidos.
+
+Las únicas direcciones autorizadas para usar la aplicación son app.elhierronomiente.com y las
+páginas de GitHub de este titular. Cualquier otra copia es ilegítima.
+
+Las bibliotecas de terceros de la carpeta vendor/ conservan sus propias licencias.
+
+Contacto para permisos: a través de elhierronomiente.com

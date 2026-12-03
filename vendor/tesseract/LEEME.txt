@@ -1,0 +1,5 @@
+Tesseract.js 5.1.1 (Apache-2.0) servido desde la propia app: nada se carga de CDN ajenos (auditoría de seguridad 03/12/2026).
+- tesseract.min.js y worker.min.js: construidos con esbuild a partir del código de github.com/naptha/tesseract.js (etiqueta v5.1.1),
+  con sustitutos mínimos para dependencias que la app no necesita (BMP, gzip, Electron, regenerator) y un idb-keyval propio.
+- tesseract-core-(simd-)lstm.wasm.js: de github.com/naptha/tesseract.js-core (v5.1.1), sin cambios.
+- eng.traineddata: de github.com/tesseract-ocr/tessdata_fast (Apache-2.0), sin comprimir.

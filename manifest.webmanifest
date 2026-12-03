@@ -1,0 +1,15 @@
+{
+  "name": "El camino del hierro · El hierro no miente",
+  "short_name": "El hierro",
+  "description": "El camino del hierro: tu entreno con Pablo Moreno Moral (El hierro no miente)",
+  "lang": "es",
+  "display": "standalone",
+  "background_color": "#1b1c1e",
+  "theme_color": "#1b1c1e",
+  "scope": "./",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
