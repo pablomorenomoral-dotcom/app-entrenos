@@ -260,6 +260,9 @@ body:has(.sesbar.on) .timer{bottom:calc(144px + var(--safeB))}
 .vhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
 .vhead b{font:20px var(--brand)}
 .x{width:44px;height:44px;border-radius:12px;border:1px solid #555855;background:#2a2c2a;font-size:18px}
+.vhead b{flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vatras{min-height:44px;padding:0 14px 0 10px;border-radius:12px;border:1px solid var(--blue);background:linear-gradient(180deg,#14a9e6,var(--blue2));color:#fff;font-weight:700;font-size:16px;white-space:nowrap}
+.vvolver{width:100%;margin-top:12px}
 .vbox{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
 .vbox iframe,#ytp{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcarga{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--mute);background:#000}
@@ -336,6 +339,7 @@ nav a.on{color:var(--blue);text-shadow:0 0 14px rgba(0,194,255,.45)}
  .video .vctl button{min-height:44px}
  .video .vctl [data-a="fs"]{grid-column:1/-1}
  .video .vbar{grid-column:2;margin:8px 0 0}
+ .video .vvolver{grid-column:2;margin:8px 0 0;min-height:44px;font-size:14px}
  .modal.grande.video .mbox{display:grid;height:100%;grid-template-rows:auto minmax(0,1fr) auto}
  .modal.grande.video .vbox{align-self:stretch;width:100%;height:100%}
 }
@@ -1246,3 +1250,107 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 .gitem span{display:flex;flex-direction:column}.gitem small{color:var(--mute);font-size:13px}
 .gdes{font-style:normal;color:#f0b84a}
 .fgym{margin-top:8px}.fgym ul{margin:4px 0;padding-left:18px;font-size:14px;color:var(--steel)}
+
+/* «Tu semana»: tres semanas (pasada, actual, próxima) */
+.semTit .semRel{font:400 14px Roboto,sans-serif;color:var(--mute)}
+.semTit.ahora .semRel{color:var(--blue)}
+.days.pasada{opacity:.82}
+
+/* Duración de los entrenos */
+.cronoIni{display:block;font-size:13px;color:var(--mute);margin-top:2px}.cronoIni b{color:var(--ink);font:inherit;font-weight:700}
+.finHoras{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
+.finHoras span{background:#262826;border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;font-size:12px;color:var(--mute)}
+.finHoras b{display:block;font:22px var(--brand);color:var(--ink)}
+.finHorasN{margin-top:4px}
+.durCmp h2{font-size:20px;margin-bottom:10px}
+.durBarras{display:grid;gap:10px}
+.durF{display:grid;grid-template-columns:minmax(110px,40%) 1fr auto;align-items:center;gap:10px}
+.durL{font-size:14px;line-height:1.2}.durL small{display:block;color:var(--mute);font-size:12px}
+.durB{height:12px;border-radius:6px;background:#262826;overflow:hidden;border:1px solid var(--line)}
+.durB i{display:block;height:100%;background:linear-gradient(90deg,#5b6166,#8a9298);border-radius:6px}
+.durF.yo .durB i{background:linear-gradient(90deg,var(--blue2),var(--blue))}
+.durF b{font:18px var(--brand);min-width:58px;text-align:right}
+
+/* Seguimiento: qué se apunta al empezar y al acabar el día */
+.momento{display:flex;align-items:center;gap:10px;margin:14px 0 2px;padding:10px 12px;border-radius:12px;background:rgba(0,194,255,.08);border:1px solid rgba(0,194,255,.25)}
+.momento.noche{background:rgba(120,110,255,.09);border-color:rgba(150,140,255,.3)}
+.momento>div{flex:1}.momento b{display:block;font:18px var(--brand)}.momento small{color:var(--mute);font-size:12.5px}
+.momIco{font-size:22px;width:30px;text-align:center}
+.alChip{white-space:nowrap;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;border:1px solid var(--blue);color:#bfefff;text-decoration:none;background:rgba(0,194,255,.12)}
+.alChip.off{border-color:var(--line);color:var(--mute);background:transparent;font-weight:500}
+.alCard .alFila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
+.alTog{display:flex;align-items:center;gap:10px;flex:1}.alTog input{width:22px;height:22px;accent-color:var(--blue)}
+.alTog small{display:block;color:var(--mute);font-size:12.5px}
+.alCard select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:#262826;padding:0 10px;font-size:16px}
+.alCard select:disabled{opacity:.45}
+.alCard.pulso{box-shadow:0 0 0 2px var(--blue)}
+.durChips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.durChips button{min-height:44px;padding:6px 12px;border-radius:12px;border:1px solid var(--line);background:#262826;font-weight:700;text-align:left;line-height:1.1}
+.durChips button small{display:block;font-weight:400;font-size:11.5px;color:var(--mute);max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.durChips button.on{border-color:var(--blue);background:rgba(0,194,255,.14)}
+.durGraf svg{display:block}
+.durGraf .gl{stroke:#3d403d;stroke-width:1}.durGraf .gy,.durGraf .gx{fill:#9c9999;font-size:11px;text-anchor:end}.durGraf .gx{text-anchor:middle}
+.durGraf .gb{fill:#6f777d}.durGraf .gb.ult{fill:#00c2ff}.durGraf .gv{fill:#e1e3e1;font-size:10.5px;text-anchor:middle}
+.durGraf .gref{stroke:#ce021e;stroke-dasharray:4 4;stroke-width:1.5}
+.durLey .ref{display:inline-block;width:18px;border-top:2px dashed #ce021e;vertical-align:middle;margin-right:4px}
+
+/* Saltar un entreno desde «Tu semana» */
+.sMini{display:block;margin:6px 0 0 auto;min-height:36px;padding:4px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--mute);font-size:13.5px}
+.sMini.rec{border-color:#b98a2c;color:#f3c768}
+.sMini:active{background:#2a2c2a}
+.durB.salt i{background:linear-gradient(90deg,#8a6a22,#f3c768)}
+.durF b small{font:400 12px Roboto,sans-serif;color:var(--mute)}
+.cdCorrerN{margin:-4px 0 10px}
+.cdAviso{background:rgba(206,2,30,.12);border:1px solid rgba(206,2,30,.45);border-radius:12px;padding:10px 12px;font-size:14.5px}
+
+/* Cliente sin mesociclo: el entreno sale apagado */
+.entApagado{margin-top:20px;text-align:center;position:relative;overflow:hidden}
+.eaIco{width:58px;height:58px;margin:4px auto 8px;border-radius:50%;display:grid;place-items:center;background:#262826;border:1px solid var(--line);color:var(--mute)}
+.eaIco svg{width:28px;height:28px}
+.entApagado h2{font-size:26px}.eaEst{margin:2px 0 10px;color:var(--mute);font-size:14px}
+.eaFantasma{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:14px 0;opacity:.35;filter:grayscale(1)}
+.eaFantasma span{border:1px dashed var(--line);border-radius:10px;padding:6px 0;font-size:11px;color:var(--mute)}.eaFantasma i{display:block;height:26px}
+.eaPz{text-align:left}
+.renov.video.exp.off{opacity:.8}
+.vtipo{margin:8px 0 6px}
+.segsel button{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:10px;border:0;background:transparent;color:var(--mute);font:700 15px "Roboto Condensed",sans-serif}
+.segsel button.on{background:linear-gradient(180deg,#14a9e6,var(--blue2));color:#fff}
+.cvid.exp{background:rgba(20,169,230,.12);border-color:rgba(20,169,230,.45)}.cvid.exp b{color:#8fd6f5}.cvid.exp+.cvid{margin-top:8px}
+/* ---- Molestias por zonas (muñeco anatómico) ---- */
+.modal.dolModal .mbox{max-width:980px;width:min(980px,100%);max-height:calc(100dvh - 16px)}
+.dolMuneco{margin:10px 0 4px}
+.dolEsc{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;font-size:12px;color:var(--mute);margin:6px 0 2px}
+.dolEsc i{height:6px;border-radius:3px;background:linear-gradient(90deg,#2fbf71,#c9d63b 40%,#f0a53a 65%,#e8452c 85%,#c21d2f)}
+.dolBtns{position:sticky;bottom:-20px;margin:0 -20px -20px;padding:10px 20px 14px;background:linear-gradient(180deg,rgba(44,46,44,.92),#2c2e2c 40%);z-index:2}
+.dolCampo .dolAcc{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.lsZonas{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}.lsZonas small{color:var(--mute)}
+.dolEvoT{margin:16px 0 2px;font-size:17px}
+.dolEvoL{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.dolEvoL li{display:grid;grid-template-columns:12px 1fr 120px;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.dolPunto{width:12px;height:12px;border-radius:50%}
+.dolNom{font-size:14px;line-height:1.25}.dolNom small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.dolSpark{width:120px;height:28px}.dolSpark line{stroke:var(--line);stroke-width:1}.dolSpark polyline{fill:none;stroke:#f0a53a;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.dolSpark circle{fill:#f0a53a}
+.dolBtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dolBtns .btn{margin:0}.dolBtns #dolOk{grid-column:1/-1}
+.modal.dolModal h2{margin-bottom:4px}.modal.dolModal .mbox>p.fine{margin:0 0 4px}
+/* ---- Chat: vista previa y visor a pantalla completa ---- */
+.msgmini{position:relative;display:block;width:min(260px,100%);max-height:340px;padding:0;margin:2px 0 4px;border:0;border-radius:14px;overflow:hidden;background:#111;cursor:zoom-in}
+.msgmini img{display:block;width:100%;height:100%;object-fit:cover}
+.msgmini .mmPlay{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;display:grid;place-items:center;padding-left:4px;background:rgba(0,0,0,.55);color:#fff;font-size:22px;border:2px solid rgba(255,255,255,.85)}
+.msgmini .mmDur{position:absolute;right:8px;bottom:8px;padding:2px 7px;border-radius:8px;background:rgba(0,0,0,.6);color:#fff;font:600 12px Roboto,sans-serif}
+.msgmini .mmEst:not(:empty){position:absolute;left:8px;bottom:8px;padding:2px 7px;border-radius:8px;background:rgba(0,0,0,.6);color:#fff;font-size:12px}
+.visor{position:fixed;inset:0;z-index:1000;background:#050505;display:flex;flex-direction:column;opacity:0;transition:opacity .18s}.visor.on{opacity:1}
+.vsBarra{display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 10px 8px;background:linear-gradient(180deg,rgba(0,0,0,.85),rgba(0,0,0,.4));z-index:2}
+.vsBtn{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:700 15px "Roboto Condensed",sans-serif}
+.vsBtn.ico{width:44px;padding:0;display:grid;place-items:center}.vsBtn.ico svg{width:22px;height:22px}.vsBtn:disabled{opacity:.45}
+.vsInfo{flex:1;min-width:0;color:#bbb;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vsZona{position:relative;flex:1;min-height:0;display:grid;place-items:center;overflow:hidden;padding-bottom:env(safe-area-inset-bottom)}
+.vsZona.zoom{display:block;overflow:auto}.vsZona.zoom .vsMedia{max-width:none;max-height:none;width:250%;height:auto;cursor:zoom-out}
+.vsMedia,.vsPrev{max-width:100%;max-height:100%;object-fit:contain;grid-area:1/1}.vsMedia{width:100%;height:100%}img.vsMedia{cursor:zoom-in}
+.vsPrev{width:100%;height:100%;filter:blur(6px) brightness(.7);transform:scale(1.02)}
+.vsCarga{grid-area:1/1;display:grid;justify-items:center;gap:10px;padding:16px 18px;border-radius:16px;background:rgba(0,0,0,.55);color:#fff;text-align:center}
+.vsAro{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.25);border-top-color:#14a9e6;animation:vsGira 0.9s linear infinite}
+@keyframes vsGira{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.vsAro{animation-duration:3s}}
+.vsNg{margin:0;padding:6px 12px calc(8px + env(safe-area-inset-bottom));color:#bbb;font-size:13px;text-align:center}
+.msgmini .mmVacio{display:block;width:100%;height:100%;min-height:120px;background:linear-gradient(110deg,#1c1e20 30%,#2a2d30 50%,#1c1e20 70%);background-size:200% 100%;animation:mmBrillo 1.4s linear infinite}
+.msgmini .mmVacio.fallo{animation:none;background:#1c1e20}
+@keyframes mmBrillo{to{background-position:-200% 0}}@media (prefers-reduced-motion:reduce){.msgmini .mmVacio{animation:none}}
