@@ -1452,3 +1452,5 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 .pestrl{list-style:none;margin:10px 0 0;padding:0}
 .pestr1{padding:12px 0;border-top:1px solid var(--line)}.pestr1:first-child{border-top:0}
 .pestr1 h3{margin:0;font-size:16px}.pestr1 .pest{margin:2px 0 0}
+/* Selector de muñeco 2D / 3D (08/12/2026, pruebas) */
+.munDim{margin:0 0 10px}.munDim button{flex:1 1 0}.munDim[hidden]{display:none}
