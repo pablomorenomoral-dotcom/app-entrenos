@@ -2,10 +2,11 @@ Muñeco anatómico 3D · El camino del hierro (El hierro no miente)
 
 Modelo anatómico: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
   https://dbarchive.biosciencedbc.jp/en/bodyparts3d/  ·  licencia: https://creativecommons.org/licenses/by/4.0/
-  Cambios (cuerpo.glb, hombre): selección de músculos y huesos, reducción de detalle, retirada de parte de la aponeurosis
-  del oblicuo externo e interno (sobre el recto abdominal) y del dorsal ancho (sobre los erectores), reparto en zonas y compresión.
+  Cambios (cuerpo.glb, hombre): selección de músculos y huesos, reducción de detalle, retirada de la parte de la aponeurosis
+  del oblicuo externo, del interno y del transverso del abdomen que tapa el recto abdominal, marcado de tendones y aponeurosis (se pintan claros),
+  reparto en zonas y compresión.
   Cambios (cuerpo_f.glb, mujer): lo anterior y, además, adaptación a proporciones femeninas medias (hombros, tórax, cintura,
   pelvis, caderas, cuello y brazos) y mamas orientativas añadidas. No es un escaneo de una mujer: es una adaptación del modelo.
 El modelo original BodyParts3D se puede reutilizar según su licencia CC BY 4.0. Los cambios hechos para esta app (simplificación,
-división en zonas, adaptación femenina y mamas) no se ofrecen con esa licencia; su uso queda reservado a esta app.
+división en zonas, marcado de tendones, adaptación femenina y mamas) no se ofrecen con esa licencia; su uso queda reservado a esta app.
 Visor: three.js r187 (MIT, LICENSE-three.txt) y el decodificador de meshoptimizer (MIT, LICENSE-meshoptimizer.txt).
