@@ -1354,3 +1354,5 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 .msgmini .mmVacio{display:block;width:100%;height:100%;min-height:120px;background:linear-gradient(110deg,#1c1e20 30%,#2a2d30 50%,#1c1e20 70%);background-size:200% 100%;animation:mmBrillo 1.4s linear infinite}
 .msgmini .mmVacio.fallo{animation:none;background:#1c1e20}
 @keyframes mmBrillo{to{background-position:-200% 0}}@media (prefers-reduced-motion:reduce){.msgmini .mmVacio{animation:none}}
+.dolEnt span{font-size:14px}.dolCierre{margin:2px 0 6px}
+.dolLinea{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 10px;font-size:14px;color:var(--mute)}.dolLinea b{color:var(--ink,#eee);font-weight:500}
