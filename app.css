@@ -1416,3 +1416,32 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 .munSexoPreg div{display:flex;gap:8px}
 .cajAviso{font-size:13px;line-height:1.45;color:var(--steel);background:rgba(255,138,128,.07);border:1px solid rgba(255,138,128,.3);border-radius:10px;padding:8px 10px;margin:8px 0 0}
 .acNotaTxt{margin:4px 0 6px;color:var(--ink);font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}.acNota small{display:block;margin-top:6px}
+/* Actividad de los clientes (08/12/2026): el muro de Pablo */
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.actSeg .badge{position:static;display:inline-block;margin-left:6px;vertical-align:middle}
+.actFiltros{display:flex;flex-direction:column;gap:10px;margin:0 0 14px}
+.actChips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.actChips::-webkit-scrollbar{display:none}
+.actChips button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--steel);border-radius:999px;padding:7px 13px;font:500 13.5px Roboto,sans-serif;min-height:36px}
+.actChips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.actCli select{width:100%;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:14.5px Roboto,sans-serif;min-height:40px}
+.actLista{list-style:none;margin:0;padding:0}
+.actDia h2{font:600 13px Roboto,sans-serif;color:var(--mute);margin:18px 2px 6px;letter-spacing:.01em}
+.actItem{position:relative}
+.actA{display:flex;align-items:flex-start;gap:12px;padding:10px 10px 10px 12px;border-radius:14px;color:var(--ink);text-decoration:none;border-left:3px solid transparent}
+.actA:hover,.actA:focus-visible{background:var(--panel)}
+.actItem.n2 .actA{border-left-color:#f0b84a;background:rgba(240,184,74,.06)}
+.actItem.n3 .actA{border-left-color:#ff6b5e;background:rgba(255,107,94,.10)}
+.actAv{position:relative;flex:0 0 42px;width:42px;height:42px;border-radius:50%;background:var(--c);display:grid;place-items:center;font:600 15px "Roboto Condensed",Roboto,sans-serif;color:#fff;box-shadow:0 0 0 2px var(--bg)}
+.actItem.nuevo .actAv{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--blue)}
+.actIco{position:absolute;right:-5px;bottom:-5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:normal 11px/1 system-ui,sans-serif;background:var(--panel2);color:var(--steel);border:2px solid var(--bg)}
+.actIco.t-hecho{background:var(--ok);color:#0f2a1c}.actIco.t-dolor,.actIco.t-nota{background:#f0b84a;color:#2b1d00}.actIco.t-lesion{background:#ff6b5e;color:#2b0805}.actIco.t-mensaje{background:var(--blue);color:#fff}
+.actTx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.actFr{font-size:14.5px;line-height:1.42;overflow-wrap:anywhere}.actFr b{font-weight:600}
+.actMeta{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute)}
+.actTag{font-style:normal;font:600 11.5px Roboto,sans-serif;padding:1px 7px;border-radius:6px}
+.actTag.a2{background:rgba(240,184,74,.18);color:#f0b84a}.actTag.a3{background:rgba(255,107,94,.18);color:#ff8a80}
+.actPunto{flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-top:17px}
+.actVacio b{display:block;margin-bottom:4px}
+.actPie{margin-top:16px}.actM2{color:#f0b84a}.actM3{color:#ff8a80}
+.actSeg .badge{min-width:20px;height:20px;line-height:20px;padding:0 6px;border-radius:999px;background:#ff6b5e;color:#fff;font:700 12px Roboto,sans-serif;text-align:center}
+.actSeg .badge[hidden],.actBadge[hidden]{display:none}
