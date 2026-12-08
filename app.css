@@ -869,7 +869,7 @@ img.ng,.fotogrande.ng{-webkit-touch-callout:none;-webkit-user-select:none;user-s
 .vistacli{border-style:dashed;border-color:rgba(0,194,255,.45);background:rgba(0,194,255,.05)}
 .vistacli b{display:block;margin-bottom:2px}
 /* ===== Tutorial del cliente ===== */
-.tuto{position:fixed;inset:0;z-index:30}
+.tuto{position:fixed;inset:0;z-index:45}
 .tutoVelo{position:absolute;inset:0;width:100%;height:100%}
 .tutoVelo>rect{fill:rgba(7,9,11,.80)}
 .tutoAro{position:absolute;border-radius:14px;box-shadow:0 0 0 2px var(--blue),0 0 0 6px rgba(0,194,255,.22),0 0 26px 6px rgba(0,194,255,.35);pointer-events:none;transition:left .3s ease,top .3s ease,width .3s ease,height .3s ease}
@@ -1356,3 +1356,63 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 @keyframes mmBrillo{to{background-position:-200% 0}}@media (prefers-reduced-motion:reduce){.msgmini .mmVacio{animation:none}}
 .dolEnt span{font-size:14px}.dolCierre{margin:2px 0 6px}
 .dolLinea{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 10px;font-size:14px;color:var(--mute)}.dolLinea b{color:var(--ink,#eee);font-weight:500}
+/* La ficha del tutorial siempre entera a la vista (08/12/2026): nunca más alta que la pantalla, y con letra algo menor en móviles bajos */
+.tutoCaja{max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain}
+.tutoCaja .tutoTxt b{color:var(--ink);font-weight:600}
+@media (max-height:760px),(max-width:380px){.tutoCaja{padding:14px 14px 10px}.tutoCaja h2{font-size:22px}.tutoCaja p{font-size:14.5px;line-height:1.42;margin-bottom:8px}.tutoProg{margin:2px 0 8px}.tutoBtns .btn{min-height:42px}}
+@media (max-height:600px){.tutoCaja h2{font-size:20px}.tutoCaja p{font-size:13.5px}}
+/* Periodo de cortesía (08/12/2026): semanas añadidas tras el fin del mesociclo, en violeta para que se vea que ya se ha pasado */
+:root{--cort:#b394ff;--cortBg:rgba(179,148,255,.09);--cortLn:rgba(179,148,255,.45)}
+.cortTag{display:inline-block;font:600 11.5px Roboto,sans-serif;letter-spacing:.02em;color:#1b1c1e;background:var(--cort);border-radius:6px;padding:2px 7px;vertical-align:middle}
+.semTit.cortesia{color:var(--cort)}
+.days.cortesia{border-left:3px solid var(--cort);padding-left:8px;border-radius:2px}
+.days.cortesia .day{background:var(--cortBg);border-color:var(--cortLn)}
+.cortAviso{border:1px solid var(--cortLn);background:var(--cortBg)}
+.cortAviso h2{font-size:18px;margin:0 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cortAviso p{margin:0 0 8px;font-size:14.5px}
+.cortMuestra{color:var(--cort);font-weight:600}
+.range.conCortesia>div:last-child b{text-decoration:line-through;text-decoration-color:var(--cort);text-decoration-thickness:2px}
+.cortFin{display:block;color:var(--cort);font-size:12.5px;margin-top:2px}
+.cald.cortesia{background:var(--cortBg);border:1px solid var(--cortLn)}
+.calley .l.cortesia{background:var(--cortBg);border:1px solid var(--cort)}
+.semTit.cortesia{flex-wrap:wrap;row-gap:4px}.semTit.cortesia .cortTag{order:5}.semTit .semRel{white-space:nowrap}
+/* Cajetilla de molestias (08/12/2026) */
+.cajDol{border-top:1px solid var(--line);margin-top:6px;padding-top:12px}
+.cajCab b{font-weight:500;display:block}.cajCab small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4;margin-top:2px}
+.cajFija{display:flex;gap:10px;margin:10px 0;padding:10px 12px;border-radius:12px;background:rgba(240,184,74,.08);border:1px solid rgba(240,184,74,.35)}
+.cajFija.hoyN{background:rgba(0,148,210,.08);border-color:rgba(0,148,210,.4)}
+.cajPin{font-size:16px;line-height:1.4}
+.cajFija small{color:#f0b84a;font-size:12.5px;text-transform:none}.cajFija.hoyN small{color:var(--blue)}
+.cajFija p{margin:2px 0 0;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+.cajLbl{display:block;font-size:14px;color:var(--steel);margin:10px 0 6px}
+#cajHoy{width:100%;box-sizing:border-box;min-height:84px;resize:vertical;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:15px/1.45 Roboto,system-ui,sans-serif}
+#cajHoy:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 2px rgba(0,148,210,.25)}
+.cajAcc{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;min-height:20px}
+.cajEst{font-size:13px;color:var(--ok)}
+.cajBitW{margin-top:10px}.cajBitW summary{cursor:pointer;font-size:14.5px;color:var(--steel);padding:6px 0}
+.cajN{color:var(--mute);font-size:13px;margin-left:6px}
+.cajBit{list-style:none;margin:6px 0 8px;padding:0 0 0 12px;border-left:2px solid var(--line)}
+.cajBit li{position:relative;padding:4px 0 10px}
+.cajBit li::before{content:"";position:absolute;left:-17px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--steel)}
+.cajBit li:first-child::before{background:#f0b84a}
+.cajBit time{display:block;font-size:12.5px;color:var(--mute)}
+.cajBit p{margin:2px 0 0;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+/* Pablo: corregir o borrar registros (08/12/2026) */
+.admCorr{border:1px dashed #f0b84a;background:rgba(240,184,74,.05)}
+.admCorr h2 small{font:500 12px Roboto,sans-serif;color:#f0b84a;margin-left:6px}
+.acF{display:flex;align-items:center;gap:10px;margin:8px 0 12px;font-size:14px;color:var(--steel)}
+.acF input,.acE input,.acE select{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:15px Roboto,sans-serif;min-height:40px}
+.acGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+.acE{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+.acE input,.acE select{width:100%;box-sizing:border-box}
+.acMol{margin:14px 0 10px}.acMol>b{display:block;font-weight:500;margin-bottom:6px}
+.acMolF{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+.acMolF span{flex:1;font-size:14px}.acMolF small{display:block;color:var(--mute);font-size:12.5px}
+.acNota textarea{width:100%;box-sizing:border-box;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:14.5px/1.45 Roboto,sans-serif}
+.acBtns{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.acBorra{color:#ff8a80}
+.acEst{min-height:18px;margin:8px 0 0}
+.munSexoPreg{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 8px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;font-size:14px;background:var(--panel2)}
+.munSexoPreg div{display:flex;gap:8px}
+.cajAviso{font-size:13px;line-height:1.45;color:var(--steel);background:rgba(255,138,128,.07);border:1px solid rgba(255,138,128,.3);border-radius:10px;padding:8px 10px;margin:8px 0 0}
+.acNotaTxt{margin:4px 0 6px;color:var(--ink);font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}.acNota small{display:block;margin-top:6px}
