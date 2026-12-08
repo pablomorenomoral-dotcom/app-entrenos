@@ -1445,3 +1445,10 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 .actPie{margin-top:16px}.actM2{color:#f0b84a}.actM3{color:#ff8a80}
 .actSeg .badge{min-width:20px;height:20px;line-height:20px;padding:0 6px;border-radius:999px;background:#ff6b5e;color:#fff;font:700 12px Roboto,sans-serif;text-align:center}
 .actSeg .badge[hidden],.actBadge[hidden]{display:none}
+/* (08/12/2026) Pagos · clientes estrella: exentos, aparte y sin colores de deuda */
+.pdot.estrella{width:auto;height:auto;background:none;color:#ffd166;font-size:13px;line-height:1;vertical-align:-1px}
+.pchip.estrella{background:rgba(255,209,102,.16);color:#ffd166}
+.pestr h2{font-size:17px;margin:0 0 4px}
+.pestrl{list-style:none;margin:10px 0 0;padding:0}
+.pestr1{padding:12px 0;border-top:1px solid var(--line)}.pestr1:first-child{border-top:0}
+.pestr1 h3{margin:0;font-size:16px}.pestr1 .pest{margin:2px 0 0}
