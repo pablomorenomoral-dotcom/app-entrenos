@@ -1616,3 +1616,7 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .cajSen .cajAviso{background:rgba(127,227,200,.06);border-color:rgba(127,227,200,.3)}
 .deslizaPill[hidden]{display:none}
 .deslizaPill:not(.on){pointer-events:none}
+/* 16/12/2026 · cerrar sesión en las pantallas sin barra de abajo */
+.salirEsp{margin:28px 0 calc(24px + var(--safeB,0px));text-align:center}
+.salirEsp .btn{width:100%}
+.salirEsp .fine{margin-top:8px}
