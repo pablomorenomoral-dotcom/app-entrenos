@@ -1722,3 +1722,50 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .lgPrevT{white-space:pre-wrap;font:13.5px/1.5 Roboto,system-ui,sans-serif;color:var(--steel);margin:6px 0 0;max-height:40vh;overflow:auto}
 
 .lockw .legalw:has(.lgBloque) > p:not(.err){text-align:left}
+/* 16/12/2026 · La serie en curso: fila que resplandece y late, con su etiqueta («Te toca», «Ahora mismo», «Siguiente») */
+.set.autoSet{position:relative;margin:14px -6px 4px;padding:8px 6px;border-radius:14px;background:linear-gradient(90deg,rgba(124,58,237,.34),rgba(162,107,255,.16) 55%,rgba(124,58,237,.30));box-shadow:0 0 0 2px var(--violeta) inset,0 0 0 0 rgba(162,107,255,.55),0 0 22px rgba(162,107,255,.35);animation:serieLate 1.15s ease-in-out infinite;z-index:1}
+.set.autoSet::before{content:attr(data-ahora);position:absolute;left:10px;top:-11px;padding:2px 10px 2px 22px;border-radius:999px;background:var(--violeta2);color:#fff;font:700 11.5px/1.5 Roboto,system-ui,sans-serif;letter-spacing:.04em;text-transform:none;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.set.autoSet::after{content:'';position:absolute;left:19px;top:-4px;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.8);animation:serieLuz 1.15s ease-out infinite}
+.set.autoSet span{color:#fff;font-size:17px;text-shadow:0 0 10px rgba(162,107,255,.9)}
+.set.autoSet input{border-color:rgba(200,170,255,.85);background:rgba(20,16,34,.75);box-shadow:0 0 0 1px rgba(162,107,255,.4)}
+.set.autoSet input:focus{border-color:#fff;box-shadow:0 0 0 3px rgba(162,107,255,.55)}
+.aplog .set.autoSet{background:linear-gradient(90deg,rgba(240,166,52,.30),rgba(240,166,52,.10) 55%,rgba(240,166,52,.26));box-shadow:0 0 0 2px #f0a634 inset,0 0 22px rgba(240,166,52,.35);animation-name:serieLateA}
+.aplog .set.autoSet::before{background:#9a5a06}
+.aplog .set.autoSet span{text-shadow:0 0 10px rgba(240,166,52,.9)}
+@keyframes serieLate{0%,100%{box-shadow:0 0 0 2px var(--violeta) inset,0 0 0 0 rgba(162,107,255,.0),0 0 16px rgba(162,107,255,.30)}50%{box-shadow:0 0 0 2px #d9c2ff inset,0 0 0 5px rgba(162,107,255,.22),0 0 38px rgba(162,107,255,.65)}}
+@keyframes serieLateA{0%,100%{box-shadow:0 0 0 2px #f0a634 inset,0 0 0 0 rgba(240,166,52,0),0 0 16px rgba(240,166,52,.28)}50%{box-shadow:0 0 0 2px #ffd28a inset,0 0 0 5px rgba(240,166,52,.2),0 0 36px rgba(240,166,52,.6)}}
+@keyframes serieLuz{0%{box-shadow:0 0 0 0 rgba(255,255,255,.85)}100%{box-shadow:0 0 0 9px rgba(255,255,255,0)}}
+@media (prefers-reduced-motion:reduce){.set.autoSet,.set.autoSet::after,.aplog .set.autoSet,.aplog .set.autoSet::after{animation:none}}
+/* 16/12/2026 · Series de aproximación: ámbar, separadas y con las normas de Pablo */
+.aplog{margin-top:12px;padding:10px 10px 8px;border:1px dashed rgba(240,166,52,.55);border-radius:14px;background:rgba(240,166,52,.06)}
+.aphd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:8px;font-size:13px;color:#f3d6a8}
+.apTag{padding:2px 10px;border-radius:999px;background:#9a5a06;color:#fff;font-weight:700;font-size:12px;letter-spacing:.03em}
+.aphd b{color:#ffd28a}
+.aplog .sets{display:grid;gap:8px}
+.apset span{color:#f0a634;font-size:13px}
+.apset input{border-color:rgba(240,166,52,.45);background:rgba(240,166,52,.05)}
+.apset input::placeholder{color:rgba(243,214,168,.75)}
+.apset input:focus{border-color:#f0a634;outline:none;box-shadow:0 0 0 2px rgba(240,166,52,.35)}
+.apNormas{margin-top:8px;font-size:13px;color:#e9dcc4}
+.apNormas summary{cursor:pointer;color:#ffd28a;font-weight:600;min-height:44px;display:flex;align-items:center}
+.apNormas summary::-webkit-details-marker{display:none}.apNormas summary::after{content:"▾";margin-left:6px}.apNormas[open] summary::after{content:"▴"}
+.apNormas ul{margin:6px 0 2px 18px;padding:0;line-height:1.45}.apNormas li{margin:4px 0}
+.log .hd span:first-child{color:#d9c2ff;font-weight:700}
+/* 16/12/2026 · Mensaje de Pablo a mitad del entreno */
+.mitadPop{position:fixed;left:50%;top:calc(100px + env(safe-area-inset-top,0px));z-index:40;width:min(560px,calc(100vw - 24px));display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start;padding:16px 14px 18px 16px;border-radius:20px;color:#fff;background:linear-gradient(140deg,#17202b,#0f2c44 60%,#123a5a);border:1px solid rgba(79,176,255,.45);box-shadow:0 22px 50px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.05) inset;transform:translate(-50%,-24px) scale(.97);opacity:0;transition:opacity .4s,transform .45s cubic-bezier(.2,.9,.3,1.15);overflow:hidden;cursor:pointer}
+.mitadPop.on{opacity:1;transform:translate(-50%,0) scale(1)}
+.mpFoto{position:relative;width:64px;height:64px;border-radius:50%;padding:3px;overflow:hidden}
+.mpFoto::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#4fb0ff,#7c3aed,#f0a634,#4fb0ff);animation:mpAro 4s linear infinite;z-index:0}
+.mpFoto img{position:relative;z-index:1;display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #0f2c44}
+.mpQuien{margin:0 0 4px;display:flex;flex-direction:column;line-height:1.2}
+.mpQuien b{font:700 16px "Roboto Condensed",Roboto,sans-serif;letter-spacing:.01em}
+.mpQuien span{font-size:12px;color:#9cc9ee}
+.mpMsg{margin:4px 0 0;font-size:15px;line-height:1.45;color:#eef6ff}
+.mpX{width:44px;height:44px;margin:-6px -4px 0 0;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.mpX:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.mpBarra{position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,#4fb0ff,#7c3aed);transform-origin:left;animation:mpBarra 11s linear forwards}
+@keyframes mpAro{to{transform:rotate(360deg)}}
+@media (max-width:360px){.mitadPop{grid-template-columns:auto 1fr;gap:10px;top:calc(110px + env(safe-area-inset-top,0px))}.mpFoto{width:48px;height:48px}.mpX{grid-column:2;grid-row:1;justify-self:end}.mitadPop .mpTx{grid-column:1/-1;grid-row:2}}
+@keyframes mpBarra{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.mitadPop{transition:opacity .2s}.mpFoto::before,.mpBarra{animation:none}}
+.aplog .set.autoSet input{border-color:rgba(255,210,138,.9);box-shadow:0 0 0 1px rgba(240,166,52,.45)}
