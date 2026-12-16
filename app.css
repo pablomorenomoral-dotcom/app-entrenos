@@ -1620,3 +1620,60 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .salirEsp{margin:28px 0 calc(24px + var(--safeB,0px));text-align:center}
 .salirEsp .btn{width:100%}
 .salirEsp .fine{margin-top:8px}
+/* 16/12/2026 · tarjeta destacada del PDF (con un brillo suave al entrar) */
+.pdfCard{position:relative;overflow:hidden;display:flex;gap:16px;align-items:center;margin:18px 0;padding:18px;border-radius:18px;
+  border:1px solid rgba(0,194,255,.55);background:linear-gradient(135deg,rgba(0,113,190,.38),rgba(11,58,92,.55) 55%,rgba(124,92,240,.28));
+  box-shadow:0 10px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08)}
+.pdfCard::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 66%);transform:translateX(-110%);animation:pdfBrillo 1.8s ease-out .6s 2}
+@keyframes pdfBrillo{to{transform:translateX(110%)}}
+.pdfIco{flex:none;width:58px;height:70px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.pdfIco svg{width:100%;height:100%}
+.pdfTx{flex:1;min-width:0}
+.pdfTx h2{margin:0 0 4px;font-size:20px;line-height:1.2;color:#fff}
+.pdfTx p{margin:0 0 12px;color:#dfe9ef;font-size:14.5px;line-height:1.4}
+.pdfCard .pdfbtn{width:100%;min-height:48px;font-size:16px;margin:0}
+@media (max-width:360px){.pdfCard{flex-direction:column;align-items:flex-start}.pdfIco{width:46px;height:56px}}
+@media (prefers-reduced-motion:reduce){.pdfCard::after{animation:none;display:none}}
+/* 16/12/2026 · marca «dato de salud» y editor de preguntas */
+.cqSal{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;font-style:normal;color:#ffd7d2;background:rgba(206,2,30,.22);border:1px solid rgba(255,107,94,.45);vertical-align:1px}
+.cqPrevAv{margin:0 0 10px;padding:8px 12px;border-radius:10px;background:rgba(240,184,74,.14);border:1px solid rgba(240,184,74,.45);color:#ffe3a8;font-size:14px}
+.cqeModal .mbox{max-width:720px}
+.cqePasos{list-style:none;margin:12px 0;padding:0;display:grid;gap:14px}
+.cqePaso{padding:14px;border-radius:14px;background:var(--panel2);border:1px solid var(--line)}
+.cqePaso>label,.cqeForm>label{display:block;margin:8px 0;color:var(--steel);font-size:14px}
+.cqePaso input,.cqeForm input,.cqeForm select,.cqeForm textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:44px}
+.cqePasoCab{display:flex;justify-content:space-between;align-items:center}
+.cqeN{font-weight:700;color:var(--blue)}
+.cqeBots{display:flex;gap:6px;flex:none}
+.cqeMini{min-width:40px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:16px;cursor:pointer}
+.cqeMini:disabled{opacity:.35;cursor:default}
+.cqeMini:focus-visible,.cqeTit:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.cqeDel{color:#ffb4ab}
+.cqeQs{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.cqeQ{border-radius:12px;background:var(--panel);border:1px solid var(--line)}
+.cqeQ.ab{border-color:var(--blue)}
+.cqeRes{display:flex;gap:8px;align-items:center;padding:6px 6px 6px 0}
+.cqeTit{flex:1;min-width:0;text-align:left;background:none;border:0;color:var(--ink);padding:8px 12px;cursor:pointer;min-height:44px}
+.cqeTit b{display:block;font-size:15px;line-height:1.3}
+.cqeTit small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}
+.cqeForm{padding:4px 14px 14px}
+.cqeNum{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.cqeNum label{color:var(--steel);font-size:14px}
+.cqeChk{display:flex!important;gap:10px;align-items:flex-start;margin:10px 0!important}
+.cqeChk input{width:22px!important;min-height:22px!important;margin:2px 0 0!important;flex:none}
+.cqeAcc{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.cqeAcc .btn{flex:1;margin-top:0}
+.cqeAv{color:#f0b84a}
+.cqeModal .mini,.fcuest .mini{min-height:44px}
+/* 16/12/2026 · ronda 7: editor legible a 320 px, campos con el estilo de la app, botones de 44 px */
+.cqePaso input,.cqeForm input:not([type=checkbox]),.cqeForm select,.cqeForm textarea{border:1px solid var(--line);border-radius:12px;background:#282928;color:var(--ink);padding:10px 12px;font-size:16px;font-family:inherit}
+.cqePaso input:focus-visible,.cqeForm input:focus-visible,.cqeForm select:focus-visible,.cqeForm textarea:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.cqeMini{min-width:44px;min-height:44px}
+.cqeAcc .btn{flex:1 1 calc(50% - 5px);white-space:normal;font-size:16px}
+@media (max-width:400px){.cqeRes{flex-wrap:wrap}.cqeTit{flex:1 1 100%}.cqeRes .cqeBots{margin-left:auto;padding:0 6px 6px}.cqeAcc .btn{flex:1 1 100%}}
+.cqSalNota{margin-top:-2px;color:#ffd7d2}
+.cqeDlg{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.6)}
+.cqeDlgBox{max-width:460px;width:100%;padding:18px;border-radius:16px;background:var(--panel);border:1px solid rgba(255,107,94,.5);box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.cqeDlgBox p{margin:0 0 10px}
+.cqeDlgBox #cqeDlgT:focus{outline:none}
+.cqeDlgBox .btn{width:100%;margin-top:10px;white-space:normal}
