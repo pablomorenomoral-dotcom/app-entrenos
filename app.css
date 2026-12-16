@@ -1763,7 +1763,7 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .mpMsg{margin:4px 0 0;font-size:15px;line-height:1.45;color:#eef6ff}
 .mpX{width:44px;height:44px;margin:-6px -4px 0 0;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .mpX:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.mpBarra{position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,#4fb0ff,#7c3aed);transform-origin:left;animation:mpBarra 11s linear forwards}
+.mpBarra{position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,#4fb0ff,#7c3aed);transform-origin:left;animation:mpBarra 20s linear forwards}
 @keyframes mpAro{to{transform:rotate(360deg)}}
 @media (max-width:360px){.mitadPop{grid-template-columns:auto 1fr;gap:10px;top:calc(110px + env(safe-area-inset-top,0px))}.mpFoto{width:48px;height:48px}.mpX{grid-column:2;grid-row:1;justify-self:end}.mitadPop .mpTx{grid-column:1/-1;grid-row:2}}
 @keyframes mpBarra{from{transform:scaleX(1)}to{transform:scaleX(0)}}
