@@ -1678,3 +1678,36 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .cqeDlgBox #cqeDlgT:focus{outline:none}
 .cqeDlgBox .btn{width:100%;margin-top:10px;white-space:normal}
 .cqPab{color:#ffe3a8;font-weight:600}
+/* ===== (v10) Aceptación: resumen, texto entero en un cuadro que hay que bajar hasta el final, una casilla obligatoria y Claude aparte ===== */
+.lgBloque{text-align:left;margin:14px 0 4px}
+.lgCapa{font-size:13.5px;line-height:1.5;color:var(--steel);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.lgCapa p{margin:0}
+.lgCaja{margin-top:10px;max-height:min(46vh,380px);overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;padding:4px 12px 8px;background:color-mix(in srgb,var(--panel) 55%,transparent)}
+.lgCaja:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.lgCaja .legal{font-size:13.5px;overflow:visible}
+.lgCaja .legal h2{font-size:17px}.lgCaja .legal h3{font-size:14.5px}
+.lgFin{margin:10px 0 2px;text-align:center;font-size:12px;letter-spacing:.04em;color:var(--steel)}
+.modal .lgFin{margin:4px 0 12px}
+.lgPista{margin:8px 2px 0;font-size:13px;font-weight:600;color:var(--steel)}
+.lgPista::before{content:'↓ '}
+.lgPista.ok{color:var(--blue)}.lgPista.ok::before{content:'✓ '}
+.lgPista.avisa{animation:lgAvisa .5s 2}
+@keyframes lgAvisa{50%{color:#ffb347}}
+@media (prefers-reduced-motion:reduce){.lgPista.avisa{animation:none;color:#ffb347}}
+.lockw .legalw .lgCompleta,.lgCompleta{margin:4px 2px 0;font-size:13px}
+.lgBloque .legalchk{margin-top:10px}
+.legalchk label.lgBloq{cursor:not-allowed}
+.legalchk label.lgBloq input{opacity:.4}
+.lgCandado{display:block;font-size:13px;font-weight:600;color:#f0c27a;margin-bottom:6px}
+.legalchk label.lgBloq input{cursor:not-allowed;pointer-events:none}   /* tocar la casilla bloqueada llega a la etiqueta, que explica qué falta */
+.legalchk .lgFrase{display:block}
+.legalchk .lgFrase + .lgFrase{margin-top:9px}
+.legalchk .lgSalud{border-left:3px solid var(--blue);padding-left:9px}
+.legalchk .lgIaYa{margin:0;padding:10px 13px;border:1px dashed var(--line);border-radius:12px;font-size:13.5px}
+.lockw .legalw:has(.lgBloque){max-width:560px}
+.lgAviso{font-size:15px;line-height:1.55;color:var(--steel)}.lgAviso p{margin:0 0 10px}
+.lockw form:has(.lgBloque){max-width:540px}
+.lgPrev{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}
+.lgPrevT{white-space:pre-wrap;font:13.5px/1.5 Roboto,system-ui,sans-serif;color:var(--steel);margin:6px 0 0;max-height:40vh;overflow:auto}
+
+.lockw .legalw:has(.lgBloque) > p:not(.err){text-align:left}
