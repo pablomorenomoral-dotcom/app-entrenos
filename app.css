@@ -1564,13 +1564,26 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .cajSen{border-top:1px solid var(--line);margin-top:10px}
 .cajSen .cajCab b{color:#7fe3c8}
 .cajSen .cajFija{background:rgba(127,227,200,.07);border-color:rgba(127,227,200,.35)}
-/* 16/12/2026 · «Tus entrenos, aquí abajo» (invita a bajar en «Tu semana») */
-.deslizaPill{position:fixed;left:50%;bottom:calc(86px + var(--safeB));z-index:6;transform:translate(-50%,16px);opacity:0;display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px 10px 20px;border:0;border-radius:999px;background:var(--blue2);color:#fff;font:600 15px/1.2 Roboto,system-ui,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12) inset;cursor:pointer;white-space:nowrap;transition:opacity .25s,transform .25s}
-.deslizaPill.on{opacity:1;transform:translate(-50%,0)}
-.deslizaPill svg{width:22px;height:22px;animation:deslizaRebote 1.4s ease-in-out infinite}
-.deslizaPill:focus-visible{outline:2px solid #fff;outline-offset:3px}
-@keyframes deslizaRebote{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
-@media (prefers-reduced-motion:reduce){.deslizaPill{transition:none}.deslizaPill svg{animation:none}}
+/* 16/12/2026 · «Desliza hacia abajo»: guía fija con un dedo que desliza y flechas en cascada */
+.bajaVelo{position:fixed;left:0;right:0;bottom:calc(66px + var(--safeB));height:170px;z-index:5;pointer-events:none;opacity:0;transition:opacity .35s;background:linear-gradient(to bottom,rgba(20,22,21,0),rgba(20,22,21,.8) 70%,rgba(20,22,21,.9))}
+.bajaVelo.on{opacity:1}
+.bajaCue{position:fixed;left:50%;bottom:calc(88px + var(--safeB));z-index:6;transform:translate(-50%,22px) scale(.96);opacity:0;visibility:hidden;pointer-events:none;display:flex;align-items:center;gap:12px;min-height:60px;max-width:calc(100vw - 28px);padding:9px 16px 9px 11px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#fff;cursor:pointer;text-align:left;font-family:Roboto,system-ui,sans-serif;background:linear-gradient(135deg,#0e7dc4,#0b6fb3 58%,#0a5c96);box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 0 rgba(42,171,238,.55),inset 0 1px 0 rgba(255,255,255,.28);transition:opacity .3s,transform .35s cubic-bezier(.2,.9,.3,1.2),visibility 0s .3s}
+.bajaCue.on{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0) scale(1);transition:opacity .3s,transform .35s cubic-bezier(.2,.9,.3,1.2);animation:bcHalo 2.2s ease-out .4s infinite}
+.bajaCue:active{transform:translate(-50%,1px) scale(.98)}
+.bajaCue:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.bcDedo{flex:none;position:relative;width:26px;height:42px;border:2px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.1)}
+.bcDedo i{position:absolute;left:50%;top:6px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#fff;box-shadow:0 0 8px rgba(255,255,255,.8);animation:bcDedo 1.5s cubic-bezier(.5,0,.3,1) infinite}
+.bcTx{display:flex;flex-direction:column;min-width:0;line-height:1.15}
+.bcTx b{font-size:16.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
+.bcTx small{font-size:12.5px;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bcFl{flex:none;width:24px;height:30px;display:flex}.bcFl svg{width:24px;height:30px;overflow:visible}
+.bcFl path{animation:bcFlecha 1.5s ease-in-out infinite}.bcFl path + path{animation-delay:.22s}
+@keyframes bcDedo{0%{transform:translateY(0);opacity:0}18%{opacity:1}70%{transform:translateY(20px);opacity:1}100%{transform:translateY(22px);opacity:0}}
+@keyframes bcFlecha{0%,100%{opacity:.25;transform:translateY(-3px)}50%{opacity:1;transform:translateY(3px)}}
+@keyframes bcHalo{0%{box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 0 rgba(42,171,238,.55),inset 0 1px 0 rgba(255,255,255,.28)}70%,100%{box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 16px rgba(42,171,238,0),inset 0 1px 0 rgba(255,255,255,.28)}}
+@media (max-width:340px){.bcTx b{font-size:15px}.bcTx small{font-size:11.5px}.bajaCue{gap:9px;padding-right:12px}}
+@media (prefers-reduced-motion:reduce){.bajaCue,.bajaCue.on{transition:opacity .2s;animation:none}.bcDedo i{animation:none;top:22px}.bcFl path{animation:none;opacity:1}}
+@media print{.bajaCue,.bajaVelo{display:none}}
 /* 16/12/2026 · Cuestionario para preparar el mesociclo */
 .cuestc{display:flex;gap:14px;align-items:flex-start;border:1px solid rgba(0,194,255,.45);background:linear-gradient(180deg,rgba(0,150,210,.14),rgba(0,150,210,.04))}
 .cuestIco{font-size:28px;line-height:1;margin-top:2px}
@@ -1614,8 +1627,6 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 #v-semana .weekbar:focus{outline:none}
 #v-semana .weekbar:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .cajSen .cajAviso{background:rgba(127,227,200,.06);border-color:rgba(127,227,200,.3)}
-.deslizaPill[hidden]{display:none}
-.deslizaPill:not(.on){pointer-events:none}
 /* 16/12/2026 · cerrar sesión en las pantallas sin barra de abajo */
 .salirEsp{margin:28px 0 calc(24px + var(--safeB,0px));text-align:center}
 .salirEsp .btn{width:100%}
