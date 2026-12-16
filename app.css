@@ -1769,3 +1769,16 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 @keyframes mpBarra{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){.mitadPop{transition:opacity .2s}.mpFoto::before,.mpBarra{animation:none}}
 .aplog .set.autoSet input{border-color:rgba(255,210,138,.9);box-shadow:0 0 0 1px rgba(240,166,52,.45)}
+
+/* (16/12/2026) Retirar el consentimiento: enlace discreto y panel aparte con casilla */
+.lgNoW{text-align:center}.lgNoW .enlace{color:var(--steel);text-decoration:underline;min-height:44px}
+.lgNoP h2{margin:0 0 6px}.lgNoP .btn{margin-top:10px}
+.lgNoC{display:flex;gap:10px;align-items:flex-start;margin:12px 0 4px;min-height:44px;cursor:pointer}.lgNoC input{width:22px;height:22px;flex:none;margin-top:1px}
+.legalw [hidden],.lgNoP[hidden]{display:none!important}
+.lgNoC span{text-align:left}
+
+/* ronda 20b (diseño): rojo legible en los botones de retirar, panel alineado y casilla separada del botón */
+.btn.peligro{color:#ffb4ab}
+.lockw .legalw .lgNoW,.lockw .legalw p.fine.lgNoW{text-align:center}
+.lockw .legalw .lgNoP p.fine{text-align:left;font-size:14px}
+.lgNoC{margin-bottom:14px}
