@@ -1677,3 +1677,4 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .cqeDlgBox p{margin:0 0 10px}
 .cqeDlgBox #cqeDlgT:focus{outline:none}
 .cqeDlgBox .btn{width:100%;margin-top:10px;white-space:normal}
+.cqPab{color:#ffe3a8;font-weight:600}
