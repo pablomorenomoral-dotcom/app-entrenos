@@ -1782,3 +1782,6 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .lockw .legalw .lgNoW,.lockw .legalw p.fine.lgNoW{text-align:center}
 .lockw .legalw .lgNoP p.fine{text-align:left;font-size:14px}
 .lgNoC{margin-bottom:14px}
+
+/* Código de cada ejercicio de una superserie (5A, 5B…) junto a su nombre, igual que en la cabecera de la superserie */
+.ex h3 .exCod{display:inline-block;margin-right:6px;padding:1px 9px 2px;border-radius:9px;background:linear-gradient(180deg,#3fd4ff,#00a6e6);color:#071016;border:1px solid #9be9ff;font:700 .72em/1.35 Roboto,sans-serif;letter-spacing:.02em;vertical-align:.18em;white-space:nowrap}
