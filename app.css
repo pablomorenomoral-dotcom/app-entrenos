@@ -1785,3 +1785,36 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 
 /* Código de cada ejercicio de una superserie (5A, 5B…) junto a su nombre, igual que en la cabecera de la superserie */
 .ex h3 .exCod{display:inline-block;margin-right:6px;padding:1px 9px 2px;border-radius:9px;background:linear-gradient(180deg,#3fd4ff,#00a6e6);color:#071016;border:1px solid #9be9ff;font:700 .72em/1.35 Roboto,sans-serif;letter-spacing:.02em;vertical-align:.18em;white-space:nowrap}
+/* ---- Tablón de novedades (17/12/2026): megáfono junto al nombre; brilla si hay una novedad sin abrir ---- */
+.whob{vertical-align:middle}
+.novBtn{position:relative;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:44px;height:44px;margin-right:4px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--panel2,#1d1e1d);color:var(--mute);cursor:pointer;transition:color .2s,border-color .2s}
+.novBtn svg{width:22px;height:22px}
+.novBtn:hover,.novBtn[aria-expanded="true"]{color:var(--ink);border-color:var(--blue,#00c2ff)}
+.novBtn:focus-visible{outline:2px solid var(--blue,#00c2ff);outline-offset:2px}
+.novBtn.nuevo{color:#fff;border-color:var(--blue,#00c2ff);background:radial-gradient(circle at 50% 45%,rgba(0,194,255,.35),rgba(0,194,255,.08) 70%),var(--panel2,#1d1e1d);animation:novBrillo 1.8s ease-in-out infinite}
+.novBtn.nuevo svg{animation:novMega 1.8s ease-in-out infinite;transform-origin:30% 50%}
+.novPunto{position:absolute;top:5px;right:5px;width:10px;height:10px;border-radius:50%;background:#ce021e;border:2px solid #131413}
+@keyframes novBrillo{0%,100%{box-shadow:0 0 0 0 rgba(0,194,255,.55),0 0 8px 1px rgba(0,194,255,.45)}50%{box-shadow:0 0 0 7px rgba(0,194,255,0),0 0 18px 5px rgba(0,194,255,.75)}}
+@keyframes novMega{0%,70%,100%{transform:rotate(0)}78%{transform:rotate(-9deg)}86%{transform:rotate(7deg)}94%{transform:rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){.novBtn.nuevo,.novBtn.nuevo svg{animation:none}.novBtn.nuevo{box-shadow:0 0 14px 4px rgba(0,194,255,.6)}}
+.novPanel{position:fixed;right:max(10px,calc((100vw - 720px)/2 + 16px));width:min(420px,calc(100vw - 20px));max-height:min(72vh,560px);overflow:auto;z-index:60;background:#181918;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 48px rgba(0,0,0,.6);padding:4px 16px 12px;transform-origin:top right;animation:novAbre .18s ease-out}
+@keyframes novAbre{from{opacity:0;transform:translateY(-6px) scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.novPanel{animation:none}}
+.novCab{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0 8px;background:#181918;border-bottom:1px solid var(--line)}
+.novCab h2{margin:0;font:400 22px var(--brand,"Roboto Condensed"),sans-serif;color:var(--ink)}
+.novX{width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--mute);font-size:18px;cursor:pointer}
+.novX:hover,.novX:focus-visible{color:var(--ink);background:rgba(255,255,255,.06)}
+.novVer{padding:12px 0 4px}
+.novVer+.novVer{border-top:1px solid var(--line)}
+.novVer h3{margin:0 0 6px;font:700 14px "Roboto Condensed",sans-serif;color:#b4b6b4;display:flex;align-items:center;gap:8px}
+.novVer h3 span{padding:2px 8px;border-radius:999px;background:var(--blue,#00c2ff);color:#00222e;font-size:11.5px}
+.novVer ul{margin:0;padding-left:18px}
+.novVer li{margin:0 0 8px;font-size:15px;line-height:1.45;color:var(--ink)}
+.novVer li b{color:#fff}
+.novPie{margin:6px 0 0;text-align:right}
+.whoCli{display:flex;align-items:center;justify-content:flex-end;flex-wrap:nowrap;min-width:0}
+.whoCli .novBtn{flex:none}
+.whoCli .whob{min-width:0}
+.whoCli .whob b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+header .wrap>img,#logo{flex:none}
+@media (max-width:360px){.whoCli .whob b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.1;overflow-wrap:anywhere}}
