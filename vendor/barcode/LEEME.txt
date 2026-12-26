@@ -1,0 +1,4 @@
+Lector de códigos de barras de respaldo (para iPhone y navegadores sin BarcodeDetector).
+- barcode-detector 3.2.6 (MIT, https://github.com/Sec-ant/barcode-detector): dist/iife/ponyfill.js → barcode-detector.js
+- zxing-wasm 3.1.9 (MIT, https://github.com/Sec-ant/zxing-wasm), basado en zxing-cpp (Apache-2.0): dist/reader/zxing_reader.wasm
+Sacados de npm el 17/12/2026 y servidos desde la propia app (sin CDN): nutricion.js le indica con locateFile que el .wasm está aquí.

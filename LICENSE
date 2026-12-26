@@ -15,6 +15,6 @@ escrito del titular, queda prohibido:
 Las únicas direcciones autorizadas para usar la aplicación son app.elhierronomiente.com y las
 páginas de GitHub de este titular. Cualquier otra copia es ilegítima.
 
-Las bibliotecas de terceros de la carpeta vendor/ conservan sus propias licencias.
+El contenido de terceros (vendor/ y datos/) conserva sus propias licencias. vendor/ia/ojo1/conceptos.bin y la lista «escala» de conceptos.json se ofrecen con CC BY-SA 4.0, y datos/alimentos-es-off.json, con ODbL 1.0: a ellos no se les aplican las prohibiciones anteriores.
 
 Contacto para permisos: a través de elhierronomiente.com

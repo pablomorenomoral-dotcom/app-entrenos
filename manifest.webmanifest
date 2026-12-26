@@ -8,6 +8,11 @@
   "theme_color": "#1b1c1e",
   "start_url": "./",
   "scope": "./",
+  "shortcuts": [
+    {"name": "Añadir comida", "short_name": "Añadir comida", "url": "./#nutricion/anadir", "icons": [{"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Escanear un código de barras", "short_name": "Escanear", "url": "./#nutricion/escanear", "icons": [{"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Agua +250 ml", "short_name": "Agua +250 ml", "url": "./#nutricion/agua", "icons": [{"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"}]}
+  ],
   "icons": [
     {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
