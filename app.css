@@ -1818,3 +1818,80 @@ body:has(.comobar) .modal,body:has(.admbar) .modal{z-index:42}
 .whoCli .whob b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 header .wrap>img,#logo{flex:none}
 @media (max-width:360px){.whoCli .whob b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.1;overflow-wrap:anywhere}}
+/* ==== Guía para instalar la app (26/12/2026): pantalla completa, letra grande, una sola cosa cada vez y el botón que hay que buscar, dibujado ==== */
+.instalar .iacc{display:flex;align-items:center;gap:6px}.instalar .iacc .ibtn{flex:1;margin:0}.instalar .iacc .ilater{flex:none;min-height:48px;padding:0 8px}
+.instalar .ipq{margin:6px 0 0;font-size:16px;line-height:1.45;color:#d8eef7}
+#instAqui{width:100%;margin-top:14px}
+.modal.giW{padding:0;background:#17191a;backdrop-filter:none;-webkit-backdrop-filter:none;align-items:stretch}
+.giW .mbox{max-width:none;max-height:none;height:100%;border:0;border-radius:0;padding:0;background:radial-gradient(110% 46% at 50% 0%,#123e5e 0%,#17242e 46%,#17191a 100%);box-shadow:none;transform:none;transition:none;overscroll-behavior:contain}
+.giH{background:none;border:0;padding:0}
+.gi{max-width:520px;min-height:100%;margin:0 auto;padding:calc(12px + var(--safeT)) 18px 0;display:flex;flex-direction:column;color:#f3f7f9;font-size:18px;line-height:1.4}
+.giTop{display:flex;justify-content:flex-end}
+.giX{min-height:44px;padding:0 4px;background:none;border:0;color:#bfe4f5;font-size:16px;text-decoration:underline;text-underline-offset:4px}
+.giH{display:flex;gap:14px;align-items:flex-start;margin:0 0 14px}
+.giH>img{width:58px;height:58px;border-radius:14px;flex:none;box-shadow:0 0 0 2px rgba(0,194,255,.6),0 8px 22px rgba(0,0,0,.45)}
+.gi h2{font-size:31px;line-height:1.08;margin:0;color:#fff;outline:none}
+.giH p{margin:7px 0 0;color:#d5e8f1}
+.giPasos{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.giPasos li{display:flex;gap:12px;padding:12px;border-radius:18px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1)}
+.giPasos li>div{flex:1}
+.giPasos p{margin:5px 0 0}.giPasos p b{color:#fff}
+.giN{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#00c2ff;color:#00202c;font:400 21px var(--brand)}
+.giNota{font-size:16px;color:#c3d8e2}
+.giPasos .giNota{margin-top:9px}.giPasos .giNota b{color:#e6f4fb}
+.giMini{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#f4f5f7;color:#0a63c9;vertical-align:-8px}.giMini svg{width:19px}
+/* los dibujos: claros, como los botones del móvil, para que no se confundan con los de la app */
+.giDib{margin-top:10px;border-radius:14px;background:#e6e8ec;color:#1b1d20;font:500 15px/1.2 system-ui,-apple-system,Roboto,sans-serif;padding:10px;pointer-events:none;user-select:none;-webkit-user-select:none}
+.giDib svg{width:22px;height:22px;display:block}
+.giObj{position:relative;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#0a63c9;border-radius:12px;box-shadow:0 0 0 3px #0094d2,0 0 0 7px rgba(0,148,210,.28);animation:giPulso 1.8s ease-out infinite}
+.giObj.red{width:42px;height:42px;justify-content:center;border-radius:50%;flex:none}
+.giObj.fila{display:flex;padding:9px 12px;color:#14171a;margin:8px 0}.giObj.fila b{font-weight:600;font-size:16px;color:#14171a}.giIc{color:#0a63c9}
+.giObj.boton{padding:9px 15px;color:#fff;background:#0a63c9}.giObj.boton b{color:#fff;font-weight:600;font-size:16px}
+@keyframes giPulso{0%{box-shadow:0 0 0 3px #0094d2,0 0 0 3px rgba(0,148,210,.5)}70%,100%{box-shadow:0 0 0 3px #0094d2,0 0 0 12px rgba(0,148,210,0)}}
+.giDib svg.giDedo{position:absolute;width:25px;height:31px;left:calc(50% + 3px);top:68%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));animation:giToca 1.8s ease-in-out infinite}
+.giObj.fila .giDedo{left:auto;right:-6px;top:58%}.giObj.boton .giDedo{left:auto;right:-9px;top:66%}
+@keyframes giToca{0%,100%{transform:translate(4px,6px)}35%,55%{transform:none}}
+.giBarra{display:flex;align-items:center;gap:9px;padding:10px 10px 18px}
+.giPill{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 8px;border-radius:21px;background:#fff}
+.giPill .giObj:first-child{margin-left:-8px}.giPill .giObj:last-child{margin-right:-8px}
+.giUrl{flex:1;text-align:center;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#3b4046}
+.giRed{flex:none;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#f7f8f9;color:#8a9097}
+.giBarra.dos{display:block}.giBarra.dos .giPill{min-height:36px}.giBot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding:0 6px;color:#8a9097}
+.giTres{letter-spacing:1px;font-size:11px;line-height:1;color:#0a63c9;font-weight:700;margin-right:-1px}.giTres.v{transform:rotate(90deg);display:block}
+.giLista{padding:7px 12px}.giLista>i{display:block;height:7px;width:58%;margin:2px 10px;border-radius:5px;background:#c7ccd2}.giLista>i:last-child{width:44%}
+.giCab{display:flex;justify-content:space-between;align-items:center;color:#5a6168}
+.giLin{display:flex;align-items:center;gap:10px;margin-top:12px;padding:9px 10px;border-radius:10px;background:#fff}.giLin img{width:36px;height:36px;border-radius:9px}.giLin b{color:#14171a;font-weight:600}
+.giLin.sw{justify-content:space-between;margin-top:8px}.giLin.sw i{width:44px;height:26px;border-radius:13px;background:#1f9d4d;position:relative}.giLin.sw i::after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.giHoja,.giVent{padding-bottom:12px}.giVent{padding:12px 12px 20px}.giVent .giLin{margin:0 0 14px}.giVent .giCab{justify-content:flex-end;gap:22px}
+.giBig{margin:14px 0}.giBig .giDib{max-width:330px;margin:0 auto}
+.gi a.btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;min-height:58px}
+.giO{margin:16px 0 8px;color:#d5e8f1}.giYa{margin:0 0 14px}.giYa[hidden]{display:none}
+.giCopia{margin:10px 0 0;padding:12px;border-radius:16px;background:rgba(0,0,0,.3);border:1px solid rgba(0,194,255,.3)}
+.giCopia code{display:block;font:500 16px/1.35 ui-monospace,Menlo,Consolas,monospace;color:#fff;overflow-wrap:anywhere;text-align:center;margin-top:10px;user-select:all;-webkit-user-select:all}.gi>.giCopia{margin:14px 0;padding:14px}
+.giEst{min-height:1.4em;margin:10px 0 0;text-align:center;color:#d5e8f1}.giEst.on{color:#8fe1ff;font-weight:600}.giEst:empty{min-height:0;margin:0}
+.giPie{position:sticky;bottom:0;z-index:2;margin:auto -18px 0;padding:22px 18px calc(14px + var(--safeB));display:grid;gap:10px;background:linear-gradient(transparent,#17191a 22px)}
+.gi .btn{min-height:58px;margin:0;font-size:20px;line-height:1.2;width:100%}.gi .btn.alt{min-height:52px;font-size:18px}
+.giPie:has(.btn + .btn:last-child:nth-child(2)){grid-template-columns:1fr 1fr}
+.giPie.una{grid-template-columns:1fr!important}
+.giToc{cursor:default}[data-gi=dibujo]{cursor:pointer}
+.giPasos .giEsD:empty{display:none}.giPasos .giEsD{margin-top:10px;padding:10px 12px;border-radius:12px;background:#0b4566;color:#e9f8ff;font-size:16px}
+.giGo.esp{opacity:.75}.giGo.ya{animation:instLatido 1.6s ease-in-out infinite}
+.giLis{display:grid;gap:10px;margin:4px 0 14px}.giPasos+.giLis,.giNota+.giLis{margin-top:14px}.giLis .btn.alt{display:flex;align-items:center;justify-content:flex-start;text-align:left;padding-left:18px;padding-right:18px;font-family:Roboto,system-ui,sans-serif;font-weight:600;font-size:17px}.giLis .giNota{margin:0;text-align:center}
+.giMsg{margin:0 0 14px;padding:14px 16px;border-radius:16px 16px 16px 4px;background:#0f4a37;color:#f1fff8;font-size:16px}
+.giOtro{margin:6px 0 14px;font-size:16px;color:#d5e8f1}.giOtro summary{min-height:44px;display:flex;align-items:center;color:#8fe1ff;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.giOtro .ipasos{margin:0;padding-left:22px}.giOtro .ipasos li{margin:7px 0}.giOtro .iico{display:inline-block;width:20px;height:20px;vertical-align:-4px;color:#8fe1ff}.giOtro .iico.t{width:auto;height:auto;font-size:20px;line-height:1;vertical-align:-2px}.giPasos .iico{display:inline-block;width:22px;height:22px;vertical-align:-5px;color:#8fe1ff}.giPasos .iico.t{width:auto;height:auto;font-size:21px;line-height:1;vertical-align:-2px}
+.giQr{max-width:250px;width:70%;margin:6px auto 12px;padding:10px;border-radius:20px;background:#fff}.giQr svg{display:block;width:100%}
+.giCasa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 12px;margin:18px auto;padding:26px 18px;max-width:340px;border-radius:30px;background:linear-gradient(160deg,#35546a,#1c2c38);border:1px solid rgba(255,255,255,.16)}
+.giPasos .giCasa{margin:10px 0 0;padding:16px 10px 12px;gap:14px 8px;border-radius:18px;max-width:none}
+.giCasa>i,.giCasa .giIcono img{width:min(52px,100%);height:auto;aspect-ratio:1}
+.giCasa>i{margin:0 auto;border-radius:14px;background:rgba(255,255,255,.17)}
+.giIcono{display:flex;flex-direction:column;align-items:center;gap:6px}.giIcono img{width:52px;height:52px;border-radius:14px}.giIcono small{font-size:12px;line-height:1.15;text-align:center;color:#fff;overflow-wrap:anywhere}
+.giIcono.luz img{animation:giPulsoI 1.8s ease-out infinite}@keyframes giPulsoI{0%{box-shadow:0 0 0 3px #00c2ff,0 0 0 3px rgba(0,194,255,.6)}70%,100%{box-shadow:0 0 0 3px #00c2ff,0 0 0 16px rgba(0,194,255,0)}}
+.giRondas{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:14px 8px 12px}.giRondas>span{display:grid;justify-items:center;align-content:start;gap:9px}.giRondas>span>i{width:42px;height:42px;border-radius:50%;background:#f7f8f9}.giRondas u{display:block;width:34px;height:7px;border-radius:5px;background:#c7ccd2}.giRondas .giObj .giDedo{top:26%;left:calc(50% + 7px)}.giRondas b{font-size:13px;font-weight:600;color:#14171a;white-space:nowrap}
+.giGo.esp::before{content:"";flex:none;width:18px;height:18px;margin-right:10px;border-radius:50%;border:3px solid rgba(255,255,255,.35);border-top-color:#fff;animation:giGiro 1.1s linear infinite}.giGo.esp{display:flex;align-items:center;justify-content:center}
+.giGira{position:relative;width:132px;height:132px;margin:44px auto;display:grid;place-items:center}.giGira img{width:78px;height:78px;border-radius:20px}.giGira span{position:absolute;inset:0;border-radius:50%;border:5px solid rgba(0,194,255,.22);border-top-color:#00c2ff;animation:giGiro 1.1s linear infinite}@keyframes giGiro{to{transform:rotate(1turn)}}
+@media (max-width:350px){.gi{padding-left:14px;padding-right:14px;font-size:17px}.gi h2{font-size:27px}.giPasos li{padding:10px;gap:9px}.giN{width:32px;height:32px;font-size:19px}.giPie{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}.giRed{width:32px;height:32px}.giBarra{gap:6px}}
+@media (max-height:480px){.giPie{position:static;margin-top:16px;padding-top:0;background:none}.gi .btn,.gi .btn.alt{min-height:46px}.gi[data-v=android] .giPie{position:sticky;grid-template-columns:1fr 1fr!important;padding-top:10px;background:#17191a}}
+@media (max-height:800px) and (min-width:700px){.giQr{max-width:190px}}
+@media (prefers-reduced-motion:reduce){.giObj,.giDib svg.giDedo,.giIcono.luz img,.giGo.ya{animation:none}.giGira span,.giGo.esp::before{animation-duration:3s}.giIcono.luz img{box-shadow:0 0 0 3px #00c2ff}}
+@media (forced-colors:active){.giObj{outline:3px solid Highlight}}
+input.malo{border-color:#ff6b6b!important;box-shadow:0 0 0 1px #ff6b6b}.numMal{margin:2px 0 8px;color:#ff9a9a;font-size:13.5px;line-height:1.4}
