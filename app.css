@@ -2387,3 +2387,6 @@ input.malo{border-color:#ff6b6b!important;box-shadow:0 0 0 1px #ff6b6b}.numMal{m
 @media (max-height:600px) and (max-width:499px){.autobar.on:not(.peque) .abGf{display:none}#v-mensajes .sub,.e2ecod.lin small span{display:none}.chatl:has(.chatvacio){padding:4px 12px}.e2ecod.lin{padding:8px 12px}}
 .modal .acc .btn.mini{min-height:44px}#wa{text-align:center}
 @media (max-width:340px){.chatrow .chatbtns{gap:4px}}
+/* (29/12/2026) con la letra del móvil grande, estos botones bajan de renglón en vez de ensanchar la página */
+#e2eNuevoCod{white-space:normal;height:auto;min-height:44px;padding:8px 12px;line-height:1.25;max-width:100%}
+a[href^="mailto:"]{overflow-wrap:anywhere}
